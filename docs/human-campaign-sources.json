@@ -1,0 +1,92 @@
+[
+  {
+    "code": "ha0",
+    "title": "Vulture Duty",
+    "sha256": "cfc657d2e504cabcc87341dd1883da09bfaf5dd994158f6db8053ab938c376f4"
+  },
+  {
+    "code": "ha1",
+    "title": "Flashburn",
+    "sha256": "073811dcd1b1947a7f216e9b3e3d73012035fd9243401fc62f2191dcf4644d13"
+  },
+  {
+    "code": "ha2",
+    "title": "Stealing Thunder",
+    "sha256": "0b7aad5b12f3efbe32d89f707feccd61bfb15b9d819b2663b964ff5c5e409f49"
+  },
+  {
+    "code": "ha3",
+    "title": "Diamond in the Rough",
+    "sha256": "f49ad07d28c32d7d3d48fa46546d5251696d823041cf4d5aee0ad1189755288c"
+  },
+  {
+    "code": "ha4",
+    "title": "Operation Jailbreak",
+    "sha256": "0561702d96155d7051ef1f66b9ba5728d9479f5bf5aab196a784f4d9f1f0e6ae"
+  },
+  {
+    "code": "ha5",
+    "title": "Under The Gun",
+    "sha256": "6ec39318ed7334b4d55803482ef3dd664532eb5eee6b3db47a2a8eb18a584fd1"
+  },
+  {
+    "code": "ha6",
+    "title": "Beheading the Snake",
+    "sha256": "4c64f2b4f049685b852bd8f81edbcb389618d0abbd14e59ba8ae9967e3ebc17f"
+  },
+  {
+    "code": "hb1",
+    "title": "Imperial Retaliation",
+    "sha256": "c41a403c556c9b11936b9455e83f993bd1e4f1625e8cb227da212a7d4f46a73f"
+  },
+  {
+    "code": "hb3",
+    "title": "Hunting the Icehawk",
+    "sha256": "6f573824c8710f7cf0d2e4cf66f480fa6a84fc741eb0189a1050333476ae553a"
+  },
+  {
+    "code": "hb4",
+    "title": "Dust to Dust",
+    "sha256": "eebf18d44abb738455ea4126edaa4f287c29c557787e3133a2afc311f5fb7eb3"
+  },
+  {
+    "code": "hc1",
+    "title": "Guardian Angel",
+    "sha256": "8cd73cbafcd3fef2d5f16af3537c9a4dd7e3ae24e8df309432ecdf5ed2814649"
+  },
+  {
+    "code": "hc2",
+    "title": "Glitch Hunt",
+    "sha256": "092d39e92905f7f3848e7c373ee9131034c416e5b6324969d77481277f3c8535"
+  },
+  {
+    "code": "hc3",
+    "title": "Ill Wind Blowing",
+    "sha256": "98e050f6d10766fa811d9ff5c0790a29f4d02e9b3cf6e3b7e314e37babd48432"
+  },
+  {
+    "code": "hd1",
+    "title": "Animal Tenacity",
+    "sha256": "6a404289c962d014121d1b6da9e186236179ba2b6d3a39262a5b06529388b121"
+  },
+  {
+    "code": "hd2",
+    "title": "Ticket to Ride",
+    "sha256": "897129f73def1f6bf557d41fcc637a716079c0d8c86cc0153d716b4a39a9552b"
+  },
+  {
+    "code": "he1",
+    "title": "A Spear in the Dark",
+    "sha256": "289b8d7c52434b3121fe6bccbab04c8f0dd06a27423336d794f7c749d1892e76"
+  },
+  {
+    "code": "he2",
+    "title": "Bowels of Night",
+    "sha256": "f907196320cc1d9ea6a0e9487823c1d9bd1d335937d28f01caff4d36a3400c30"
+  },
+  {
+    "code": "he3",
+    "title": "Fear No Evil",
+    "sha256": "968bb41a1e305387b610609dfb71f29a4f56d70a305e9c8d35343b1392688910"
+  }
+]

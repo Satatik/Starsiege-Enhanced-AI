@@ -1,0 +1,21 @@
+{
+  "Enabled": true,
+  "SmoothMovement": true,
+  "FriendlyFireAvoidance": true,
+  "SplashAvoidance": true,
+  "PostKillRegroup": true,
+  "FollowRecovery": true,
+  "ProtectPlayer": true,
+  "LoadoutRangeSupport": true,
+  "ShieldManagement": true,
+  "ShieldCapacitor": true,
+  "ShieldFocus": 0.5,
+  "FireLaneRadius": 14,
+  "FireLaneHysteresis": 5,
+  "RegroupDistance": 150,
+  "StuckSeconds": 8,
+  "QuietSeconds": 3,
+  "RecoveryCooldown": 30,
+  "MaxRecoveryRetries": 2,
+  "SupportDistance": 350
+}
